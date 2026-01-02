@@ -1,6 +1,5 @@
 .env
 .venv
-vector_db
 
 # Python
 __pycache__/
